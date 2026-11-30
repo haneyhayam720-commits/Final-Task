@@ -1,0 +1,63 @@
+body {
+  font-family: Tahoma, Arial;
+  background-color: #f0f0f0;
+  color: #000000;
+  margin: 20px;
+  line-height: 1.6;
+}
+
+.main {
+  background-color: white;
+  width: 85%;
+  margin: auto;
+  padding: 25px;
+  border: 1px solid #cccccc;
+}
+
+h1 {
+  color: #0044cc;
+  text-align: center;
+}
+
+h2 {
+  color: #0044cc;
+  border-bottom: 1px solid #dddddd;
+  padding-bottom: 5px;
+}
+
+h3 {
+  color: #006633;
+}
+
+.student {
+  background-color: #eef5ff;
+  padding: 10px;
+  border: 1px solid #bbd3ff;
+  margin-bottom: 15px;
+}
+
+button {
+  background-color: #0044cc;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  margin-left: 5px;
+  font-size: 14px;
+}
+
+.image-box {
+  text-align: center;
+  margin: 15px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #cccccc;
+  padding: 8px;
+  text-align: right;
+}
