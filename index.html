@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>التخزين السحابي و Google Drive</title>
+    <style>
+        body {
+            font-family: Tahoma, Arial;
+            background-color: #f0f0f0;
+            color: #000000;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        .main {
+            background-color: white;
+            width: 85%;
+            margin: auto;
+            padding: 25px;
+            border: 1px solid #cccccc;
+        }
+
+        h1 {
+            color: #0044cc;
+            text-align: center;
+        }
+
+        h2 {
+            color: #0044cc;
+            border-bottom: 1px solid #dddddd;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: #006633;
+        }
+
+        .student {
+            background-color: #eef5ff;
+            padding: 10px;
+            border: 1px solid #bbd3ff;
+            margin-bottom: 15px;
+        }
+
+        button {
+            background-color: #0044cc;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+            margin-left: 5px;
+            font-size: 14px;
+        }
+
+        .image-box {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #999999;
+            padding: 8px;
+            text-align: right;
+        }
+
+        th {
+            background-color: #0044cc;
+            color: white;
+        }
+    </style>
+</head>
+<body id="page">
+
+<div class="main" id="content">
+    <h1>التخزين السحابي: كيف يخزن Google Drive الملفات ويسمح بمشاركتها</h1>
+
+    <div class="student">
+        <p><strong>اسم الطالب:</strong> هيام هاني محمود حسن علي منصور</p>
+        <p><strong>الرقم الجامعي:</strong> 2501003</p>
+    </div>
+
+    <button onclick="welcome()">رسالة ترحيب</button>
+    <button onclick="changeColor()">تغيير لون الخلفية</button>
+
+    <h2>المقدمة</h2>
+    <p>
+        أصبحت البيانات والملفات جزءاً أساسياً في الدراسة والعمل اليومي، ومع زيادة حجم الملفات لم تعد وسائل التخزين التقليدية مثل الأقراص الصلبة (<strong>Hard Disks</strong>) والفلاشات (<strong>USB</strong>) كافية بسبب احتمالية تلفها أو ضياعها. لذلك ظهرت تقنية <strong>التخزين السحابي (Cloud Storage)</strong> التي تسمح بحفظ الملفات على الإنترنت والوصول إليها من أي جهاز في أي وقت.
+    </p>
+
+    <div class="image-box">
+        <img src="drive.jpg" alt="Google Drive" width="180">
+    </div>
+
+    <h2>عرض الموضوع</h2>
+
+    <h3>أولاً: ما هو التخزين السحابي؟</h3>
+    <p>
+        التخزين السحابي هو حفظ البيانات والملفات عبر شبكة الإنترنت على خوادم كبيرة (<strong>Data Centers</strong>) تديرها شركات متخصصة مثل Google وMicrosoft وAmazon.
+    </p>
+
+    <p><strong>مميزات التخزين السحابي:</strong></p>
+    <ul>
+        <li><strong>سهولة الوصول:</strong> فتح الملفات وتعديلها من الموبايل أو اللابتوب في أي مكان يتوفر فيه إنترنت.</li>
+        <li><strong>الأمان والنسخ الاحتياطي:</strong> حماية الملفات من الضياع إذا تعطل الجهاز الشخصي.</li>
+        <li><strong>توفير المساحة:</strong> الحصول على مساحة مجانية على الإنترنت دون الحاجة لشراء وحدات تخزين إضافية.</li>
+    </ul>
+
+    <h3>ثانياً: منصة Google Drive</h3>
+    <p>
+        يُعد <strong>Google Drive</strong> من أشهر خدمات التخزين السحابي، حيث يوفر للمستخدم مساحة تخزين مجانية تصل إلى <strong>15 جيجابايت</strong> مرتبطة بحساب جوجل.
+    </p>
+
+    <p><strong>1. طريقة تخزين وحماية الملفات:</strong></p>
+    <ul>
+        <li><strong>التشفير (Encryption):</strong> يتم تشفير الملفات أثناء رفعها وتحميلها عبر بروتوكول <strong>SSL/TLS</strong>، كما تُشفر على الخوادم بنظام <strong>AES 256-bit</strong> لحماية خصوصية المستخدم.</li>
+        <li><strong>النسخ المتعدد (Redundancy):</strong> يتم حفظ أكثر من نسخة للملف في مراكز بيانات مختلفة لضمان عدم فقدانه.</li>
+    </ul>
+
+    <p><strong>2. مشاركة الملفات والصلاحيات:</strong></p>
+    <p>
+        يسمح Google Drive بمشاركة الملفات عبر رابط أو عبر البريد الإلكتروني مع تحديد صلاحية كل شخص كما في الجدول التالي:
+    </p>
+
+    <table>
+        <tr>
+            <th>الصلاحية</th>
+            <th>الاسم بالإنجليزية</th>
+            <th>ما يمكن للمستخدم فعله</th>
+        </tr>
+        <tr>
+            <td><strong>عرض فقط</strong></td>
+            <td>Viewer</td>
+            <td>قراءة الملف وتحميله بدون تعديل أو حذف.</td>
+        </tr>
+        <tr>
+            <td><strong>تعليق</strong></td>
+            <td>Commenter</td>
+            <td>كتابة ملاحظات وتعليقات دون تغيير محتوى الملف.</td>
+        </tr>
+        <tr>
+            <td><strong>تعديل</strong></td>
+            <td>Editor</td>
+            <td>تعديل الملف ومشاركته وحذفه في نفس الوقت.</td>
+        </tr>
+    </table>
+
+    <h3>ثالثاً: استخدامات Google Drive في حياتنا اليومية</h3>
+    <ul>
+        <li><strong>في الجامعة:</strong> مشاركة المحاضرات والأبحاث والمشاريع بين الطلاب والدكاترة.</li>
+        <li><strong>في العمل:</strong> حفظ الملفات والتقارير والوصول إليها من أي مكان.</li>
+        <li><strong>في الاستخدام الشخصي:</strong> حفظ الصور والفيديوهات لتوفير مساحة الهاتف.</li>
+    </ul>
+
+    <h2>الخاتمة</h2>
+    <p>
+        يساعد التخزين السحابي ومنصة <strong>Google Drive</strong> في تسهيل حفظ ومشاركة الملفات بأمان وسرعة، مما يجعله أداة مهمة للطلاب والمستخدمين في مختلف المجالات.
+    </p>
+
+    <h2>المراجع</h2>
+    <ul>
+        <li><a href="https://support.google.com/drive/" target="_blank">Google Drive Help Center - How Google Drive Stores Your Data</a></li>
+        <li><a href="https://www.techtarget.com/searchcloudcomputing/definition/cloud-storage" target="_blank">TechTarget - Cloud Storage Definition</a></li>
+        <li><a href="https://mawdoo3.com/" target="_blank">موقع موضوع - مفهوم الحوسبة السحابية وتطبيقاتها</a></li>
+    </ul>
+</div>
+
+<script>
+    function welcome() {
+        alert("أهلاً بك في صفحة التقرير البحثي الخاص بالطالبة هيام هاني");
+    }
+
+    var isDark = false;
+    function changeColor() {
+        if (isDark == false) {
+            document.getElementById("page").style.backgroundColor = "#222222";
+            document.getElementById("content").style.backgroundColor = "#333333";
+            document.getElementById("content").style.color = "white";
+            isDark = true;
+        } else {
+            document.getElementById("page").style.backgroundColor = "#f0f0f0";
+            document.getElementById("content").style.backgroundColor = "white";
+            document.getElementById("content").style.color = "black";
+            isDark = false;
+        }
+    }
+</script>
+
+</body>
+</html>
